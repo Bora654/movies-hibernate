@@ -42,9 +42,9 @@ public class Main {
   //      Movie movie =movieRepository.findById(1L);
  //       actor.addMovie(movie);
     //    actorRepository.save(actor);
-        Scanner scanner=new Scanner(System.in);
-        GenreService genreService =new GenreService(genreRepository,scanner);
-        Genre genre = genreService.update();
-        System.out.println(genre);
+      //  Scanner scanner=new Scanner(System.in);
+     //   GenreService genreService =new GenreService(genreRepository,scanner);
+     //   Genre genre = genreService.update();
+      //  System.out.println(genre);
     }
 }
